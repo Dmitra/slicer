@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 120
+exclude = ["profiles"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "ANN001", "ANN201"]
+ignore = ["E731", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"test/*" = ["ANN"]
